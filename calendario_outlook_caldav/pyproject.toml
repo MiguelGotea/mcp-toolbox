@@ -2,7 +2,7 @@
 name = "caldav-mcp"
 version = "0.1.0"
 requires-python = ">=3.10"
-dependencies = ["mcp", "caldav"]
+dependencies = ["mcp<2", "caldav"]
 
 [project.scripts]
 caldav-mcp = "caldav_mcp.server:main"
