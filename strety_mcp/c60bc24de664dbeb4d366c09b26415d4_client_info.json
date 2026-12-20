@@ -1,0 +1,21 @@
+{
+  "redirect_uris": [
+    "http://127.0.0.1:8218/oauth/callback"
+  ],
+  "token_endpoint_auth_method": "none",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "client_name": "MCP CLI Proxy",
+  "client_uri": "https://github.com/modelcontextprotocol/mcp-cli",
+  "scope": "read write",
+  "software_id": "2e6dc280-f3c3-4e01-99a7-8181dbd1d23d",
+  "software_version": "0.19.0",
+  "client_id": "Kt1xDs0odsmDtf29M_NdptEmwj_HXymji4oOJFLxP3w",
+  "client_id_issued_at": 1797693141,
+  "issuer": "https://2.strety.com"
+}
